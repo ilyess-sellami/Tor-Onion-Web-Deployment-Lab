@@ -241,7 +241,7 @@ No output is expected.
 
 ---
 
-## 9 Optional: Remove the Onion Service Configuration
+## 9. (Optional) Remove the Onion Service Configuration
 
 If you want to completely remove the lab configuration rather than simply shut it down:
 
