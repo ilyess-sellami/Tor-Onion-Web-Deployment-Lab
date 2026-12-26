@@ -1,5 +1,9 @@
 # Tor Onion Web Deployment Lab
 
+![](Banner.png)
+
+---
+
 ## Overview
 
 This project demonstrates how to host a simple PHP web application on Linux and make it accessible through the Tor network using a v3 Onion Service.
