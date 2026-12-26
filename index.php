@@ -64,6 +64,7 @@ $time = date('Y-m-d H:i:s');
         <p>Server: <?= htmlspecialchars($server, ENT_QUOTES, 'UTF-8') ?></p>
         <p>Server Protocol: <?= htmlspecialchars($protocol, ENT_QUOTES, 'UTF-8') ?></p>
         <p>Server Time: <?= htmlspecialchars($time, ENT_QUOTES, 'UTF-8') ?></p>
+        <p>Developer: Ilyess SELLAMI </p>
     </div>
 </body>
 </html>
