@@ -59,7 +59,7 @@ $time = date('Y-m-d H:i:s');
 
         <hr>
 
-        <p>Hosting Environment: Kali Linux</p>
+        <p>Hosting Environment: Linux</p>
         <p>Application: PHP</p>
         <p>Server: <?= htmlspecialchars($server, ENT_QUOTES, 'UTF-8') ?></p>
         <p>Server Protocol: <?= htmlspecialchars($protocol, ENT_QUOTES, 'UTF-8') ?></p>
