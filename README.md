@@ -200,17 +200,72 @@ Confirm Apache is listening only on `127.0.0.1:8080`.
 
 ---
 
-## Security Considerations
+## 8. Lab Shutdown and Cleanup
 
-- Keep the Onion Service private keys protected.
-- Do not expose Apache directly to external networks.
-- Do not enable PHP error display in production.
-- Keep and installed packages updated.
-- Do not publish the contents of the Tor service directory.
-- This demonstration website is public to anyone who knows its Onion address.
+After completing the deployment and testing, shut down the services to avoid leaving the Onion Service running unnecessarily.
+
+Stop Apache and Tor
+
+```bash
+sudo systemctl stop apache2
+sudo systemctl stop tor@default
+```
+
+Disable Automatic Startup
+
+```bash
+sudo systemctl disable apache2
+sudo systemctl disable tor@default
+```
+
+Verify Services Are Stopped
+
+```bash
+8. Stop and Manage Apache and Tor Servicessudo systemctl is-active tor@default
+```
+
+Expected output:
+
+```text
+inactive
+inactive
+```
+
+Verify that Apache is no longer listening on port 8080:
+
+```bash
+sudo ss -lntp | grep 8080
+```
+
+No output is expected.
 
 ---
 
-## Disclaimer
+## 9 Optional: Remove the Onion Service Configuration
+
+If you want to completely remove the lab configuration rather than simply shut it down:
+
+Edit the Tor configuration:
+
+```bash
+sudo nano /etc/tor/torrc
+```
+
+Remove the following lines:
+
+```text
+HiddenServiceDir /var/lib/tor/php_onion/
+HiddenServicePort 80 127.0.0.1:8080
+```
+
+Remove the Onion Service directory:
+
+```bash
+sudo rm -rf /var/lib/tor/php_onion
+```
+
+---
+
+# Disclaimer
 
 This project is intended for educational purposes and authorized lab environments. All deployment and testing activities should be performed on systems you own or have permission to administer.
