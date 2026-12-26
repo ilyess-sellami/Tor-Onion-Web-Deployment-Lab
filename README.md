@@ -266,6 +266,6 @@ sudo rm -rf /var/lib/tor/php_onion
 
 ---
 
-# Disclaimer
+## Disclaimer
 
 This project is intended for educational purposes and authorized lab environments. All deployment and testing activities should be performed on systems you own or have permission to administer.
